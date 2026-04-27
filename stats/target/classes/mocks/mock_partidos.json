@@ -1,0 +1,24 @@
+[
+  {
+    "gameKey": 10001,
+    "homeTeamID": 15,
+    "awayTeamID": 31,
+    "season": 2026,
+    "week": 1,
+    "date": "2026-09-08T20:20:00",
+    "homeScore": 24,
+    "awayScore": 21,
+    "status": "Final"
+  },
+  {
+    "gameKey": 10002,
+    "homeTeamID": 31,
+    "awayTeamID": 15,
+    "season": 2026,
+    "week": 2,
+    "date": "2026-09-15T20:20:00",
+    "homeScore": 17,
+    "awayScore": 30,
+    "status": "Final"
+  }
+]

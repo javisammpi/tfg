@@ -1,0 +1,35 @@
+[
+  {
+    "playerID": 28269,
+    "gameKey": 10001,
+    "passingYards": 0,
+    "rushingYards": 12,
+    "receivingYards": 85,
+    "passingTouchdowns": 0,
+    "rushingTouchdowns": 0,
+    "receivingTouchdowns": 1,
+    "passingInterceptions": 0
+  },
+  {
+    "playerID": 28270,
+    "gameKey": 10001,
+    "passingYards": 0,
+    "rushingYards": 0,
+    "receivingYards": 45,
+    "passingTouchdowns": 0,
+    "rushingTouchdowns": 0,
+    "receivingTouchdowns": 0,
+    "passingInterceptions": 0
+  },
+  {
+    "playerID": 28280,
+    "gameKey": 10001,
+    "passingYards": 250,
+    "rushingYards": 20,
+    "receivingYards": 0,
+    "passingTouchdowns": 2,
+    "rushingTouchdowns": 1,
+    "receivingTouchdowns": 0,
+    "passingInterceptions": 1
+  }
+]

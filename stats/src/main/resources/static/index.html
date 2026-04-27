@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFL Stats Dashboard</title>
+    <meta name="description" content="Dashboard profesional de estadísticas NFL: equipos, jugadores y resultados de temporada.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Barra de Navegación -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <span class="logo-icon">🏈</span>
+            <span class="logo-text">NFL Stats Dashboard</span>
+        </div>
+        <div class="nav-links">
+            <a href="#" id="menu-teams" class="active">Equipos</a>
+            <a href="#" id="menu-players">Jugadores</a>
+            <a href="#" id="menu-matches">Partidos</a>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="container">
+
+        <!-- Panel de Control -->
+        <section class="control-panel">
+            <div class="control-panel-left">
+                <h2 id="section-title">Gestión de Equipos</h2>
+
+                <!-- Filtro temporada: Jugadores -->
+                <div id="player-filter-row" class="filter-row hidden">
+                    <label for="season-select">Temporada:</label>
+                    <select id="season-select" class="season-select"></select>
+                </div>
+
+                <!-- Buscador de jugadores -->
+                <div id="player-search-row" class="filter-row hidden">
+                    <div class="search-wrapper">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="player-search-input" class="search-input" placeholder="Buscar jugador por nombre…" autocomplete="off">
+                    </div>
+                </div>
+
+                <!-- Filtro temporada: Partidos -->
+                <div id="match-season-row" class="filter-row hidden">
+                    <label for="match-season-select">Temporada:</label>
+                    <select id="match-season-select" class="season-select"></select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Área de la tabla -->
+        <section class="content-area">
+            <div id="loader" class="loader-container hidden">
+                <div class="spinner"></div>
+                <p>Cargando datos...</p>
+            </div>
+
+            <div class="table-card">
+                <table id="data-table" class="stats-table">
+                    <thead id="table-head"></thead>
+                    <tbody id="table-body"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Estadísticas -->
+    <div id="stats-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-player-name">Estadísticas del Jugador</h3>
+                <button id="modal-close" class="btn-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <table class="stats-table">
+                    <thead>
+                        <tr>
+                            <th>Partido</th>
+                            <th style="text-align:right">Yardas</th>
+                            <th style="text-align:right">TD</th>
+                            <th style="text-align:right">INT</th>
+                        </tr>
+                    </thead>
+                    <tbody id="modal-table-body"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toasts -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
