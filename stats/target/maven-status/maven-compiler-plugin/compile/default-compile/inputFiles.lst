@@ -1,26 +1,3 @@
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\config\RestTemplateConfig.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\controller\EstadisticaController.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\controller\InitController.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\controller\JornadaController.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\controller\PartidoController.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\controller\PlayerController.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\controller\TeamController.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\dto\EstadisticaDTO.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\dto\PartidoDTO.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\dto\PlayerDTO.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\dto\TeamDTO.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\dto\TimeframeDTO.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\model\Estadistica.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\model\Jornada.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\model\Partido.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\model\Player.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\model\Team.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\model\Timeframe.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\repository\EstadisticaRepository.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\repository\JornadaRepository.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\repository\PartidoRepository.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\repository\PlayerRepository.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\repository\TeamRepository.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\repository\TimeframeRepository.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\service\NflDataService.java
-C:\Users\javis\Downloads\stats\src\main\java\com\nfl\stats\StatsApplication.java
+version https://git-lfs.github.com/spec/v1
+oid sha256:76fe331a42c2bedc09941d6bb0f5bf35da335e2cc711a97df599115e90626ee8
+size 2889

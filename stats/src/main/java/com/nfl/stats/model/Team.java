@@ -1,25 +1,3 @@
-package com.nfl.stats.model;
-
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
-
-@Entity
-@Table(name = "teams")
-@Getter
-@Setter
-@NoArgsConstructor
-@AllArgsConstructor
-public class Team {
-
-    @Id
-    private Long id;
-
-    private String name;
-
-    private String city;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:77951231f315201b96e7be76fc1097c06c1832ccdd1db06e1bbcd127b157211d
+size 530

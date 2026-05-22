@@ -1,4 +1,3 @@
-$env:JAVA_HOME = "C:\Users\javis\.jdks\openjdk-26"
-$env:PATH = "$env:JAVA_HOME\bin;" + $env:PATH
-Write-Host "Using Java: $(& java -version 2>&1 | Select-Object -First 1)"
-& .\mvnw compile 2>&1 | Select-Object -Last 15
+version https://git-lfs.github.com/spec/v1
+oid sha256:3ce636294ca8f597e5f9d98a690ea4a0408c36b1bc31675723429ff13fcb012f
+size 10

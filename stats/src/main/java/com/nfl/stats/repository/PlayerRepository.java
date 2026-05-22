@@ -1,13 +1,3 @@
-package com.nfl.stats.repository;
-
-import com.nfl.stats.model.Player;
-import java.util.List;
-import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.stereotype.Repository;
-
-@Repository
-public interface PlayerRepository extends JpaRepository<Player, Long> {
-    List<Player> findBySeason(String season);
-    List<Player> findBySeasonOrderByTeamNameAscNameAsc(String season);
-    List<Player> findBySeasonAndNameContainingIgnoreCaseOrderByTeamNameAscNameAsc(String season, String name);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:71c0f98f86b5516a1ba57a2aff66cd3f785e92cb34e1cf27294b694df1122e56
+size 631

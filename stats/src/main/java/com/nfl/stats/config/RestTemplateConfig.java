@@ -1,14 +1,3 @@
-package com.nfl.stats.config;
-
-import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Configuration;
-import org.springframework.web.client.RestTemplate;
-
-@Configuration
-public class RestTemplateConfig {
-
-    @Bean
-    public RestTemplate restTemplate() {
-        return new RestTemplate();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:573cf4ef758590b2df8fdd5985c7465f0bf18274ce5d154b65d48b5e71e37a14
+size 340

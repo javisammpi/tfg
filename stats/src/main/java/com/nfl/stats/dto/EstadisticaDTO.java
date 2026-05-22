@@ -1,16 +1,3 @@
-package com.nfl.stats.dto;
-
-import lombok.Data;
-
-@Data
-public class EstadisticaDTO {
-    private Long playerID;
-    private Long gameKey;
-    private Integer passingYards;
-    private Integer rushingYards;
-    private Integer receivingYards;
-    private Integer passingTouchdowns;
-    private Integer rushingTouchdowns;
-    private Integer receivingTouchdowns;
-    private Integer passingInterceptions;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b43d072d51cd77dc946850e255203a9f7aaf40b81fcd055dd781a0404d458f4b
+size 2093

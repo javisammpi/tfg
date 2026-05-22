@@ -1,30 +1,3 @@
-package com.nfl.stats.dto;
-
-import com.fasterxml.jackson.annotation.JsonProperty;
-import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
-import lombok.Data;
-
-@Data
-@JsonIgnoreProperties(ignoreUnknown = true)
-public class PlayerDTO {
-    @JsonProperty("PlayerID")
-    private Long playerID;
-
-    @JsonProperty("FirstName")
-    private String firstName;
-    
-    @JsonProperty("LastName")
-    private String lastName;
-
-    @JsonProperty("Name")
-    private String name;
-
-    @JsonProperty("Position")
-    private String position;
-
-    @JsonProperty("FantasyPosition")
-    private String fantasyPosition;
-
-    @JsonProperty("Season")
-    private String season;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:878030b5c9c82c936fbf11941672d042407aac933936ec52e4876485c1efdd92
+size 784

@@ -1,9 +1,3 @@
-package com.nfl.stats.repository;
-
-import com.nfl.stats.model.Team;
-import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.stereotype.Repository;
-
-@Repository
-public interface TeamRepository extends JpaRepository<Team, Long> {
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d1a47f6e4a3ce8d8f11217b7c0ee3616dfdf94fd77e70e638100143fc478c5ba
+size 350

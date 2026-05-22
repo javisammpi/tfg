@@ -1,34 +1,3 @@
-package com.nfl.stats.model;
-
-import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
-
-@Entity
-@Table(name = "estadisticas")
-@Getter
-@Setter
-@NoArgsConstructor
-@AllArgsConstructor
-public class Estadistica {
-
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
-
-    @ManyToOne
-    @JoinColumn(name = "jugador_id")
-    private Player jugador;
-
-    @ManyToOne
-    @JoinColumn(name = "partido_id")
-    private Partido partido;
-
-    private Integer yardas;
-    
-    private Integer touchdowns;
-    
-    private Integer intercepciones;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6b8fb6c9af02150968595ae0e5afc5413636e91a41e1f49735266d97820b2210
+size 650

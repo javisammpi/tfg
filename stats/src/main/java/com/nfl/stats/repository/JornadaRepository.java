@@ -1,12 +1,3 @@
-package com.nfl.stats.repository;
-
-import com.nfl.stats.model.Jornada;
-import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.stereotype.Repository;
-
-import java.util.List;
-
-@Repository
-public interface JornadaRepository extends JpaRepository<Jornada, Long> {
-    List<Jornada> findByTimeframeId(Long timeframeId);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9c2f8a1fe96abe91deebce8e35c1591c4278c0fe312e5c62355282078db85d6c
+size 351
